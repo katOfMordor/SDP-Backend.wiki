@@ -1,7 +1,7 @@
 # SDP Backend Wiki
 ### The backend of a exam-scheduling system
 
-file:///home/katofgondor/Desktop/images.jpeg
+![](https://www.kisspng.com/png-agenda-computer-icons-meeting-clip-art-icon-schedu-615709/)
 
 In large tertiary institutions ,scheduling can be a cumbersome task. The large number of students, courses and the sheer diversity characteristic of cosmopolitan institutions can make the task of scheduling exams a bit more than trivial. The difficulty of this task, traditionally done manually by a team of tireless employees in the 'examination board', is worsened by amongst other factors:cross faculty students and practical limitations on the number of exam sessions available, venues, the existence of religious and public holidays and the like.
 
