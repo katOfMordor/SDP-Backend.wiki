@@ -1,5 +1,5 @@
 # SDP Backend Wiki
-###The backend of a exam-scheduling system
+### The backend of a exam-scheduling system
 
 ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjA_IT2lYbdAhUD66QKHZg3DcQQjRx6BAgBEAU&url=http%3A%2F%2Fchittagongit.com%2Ficon%2Fvector-calendar-icon-27.html&psig=AOvVaw2S4DkF4NbjTroQgnW321GO&ust=1535216656540987)
 
@@ -22,7 +22,8 @@ At a high level the backend will,in end,be able to perform the following tasks:
 * Generate different graphs based on the parameter(number of students) that define a clash
 * Generate different graphics based on different colouring schemes
 
-Technology
+### Technology
+The algorithms ins this sections are programmed in python wit jupyter-notebook and express.js for the middleware
 
 
 
