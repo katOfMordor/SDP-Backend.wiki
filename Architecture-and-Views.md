@@ -70,6 +70,42 @@ This is a description of the logical view of the architecture. It describes the 
 
 The ESS is divided into 3 layers. The layering model of the ESS application is based on associating each layer with a particular responsibility. This model was chosen because it separates various system responsibilities from one another so as to improve system development, reusability and maintenance. 
 
+## 8.2 Architecturally Significant Design Packages
+
+# 9. Process View
+
+A description of the process view of the architecture. It elaborates the run time behaviour of the system. The Sequence Diagram illustrates the exam scheduling organized as executable processes. Processes exist to support uploading csv files, specifying clash parameters, generating the timetable, viewing the timetable in different formats. 
+
+# 10. Deployment View
+
+Being a web application, this ESS system is hosted in a remote server. The database is hosted in some other hosting space. Most of the processing (generating the timetable) is done in the backend, so that the client computer does not spend too much of CPU power. A deployment diagram is shown below to visualise the software-to-hardware implementation.
+
+# 11. Implementation View
+
+ESS (Exam Scheduling System) is a web application that follows the MVC architecture pattern. The reason being that, it separates functions into layers thus improving maintainability and reusability.
+
+The client layer contains the graphical user interfaces (web pages). The actions of these web pages are handled by controller classes. Controller classes invokes and instantiates objects of model classes that contain business logic. Separating packages in this manner reduces complexity. This is depicted diagrammatically in the Package Diagram below.
+
+The model classes can be subdivided into two layers, the business layer and the data layer. Data layer is manipulated through the DBMS framework. The business layer contains the main entity classes that process the actual algorithm.
+
+# 12. Data View
+
+# 13. Size and Performance
+
+The selected architecture supports the sizing and timing requirements through the implementation of a client-server architecture. The client portion is implemented on local campus PCs or remote dial up PCs. The size of the software is still not calculated but will be known by the end of the project. The client computers need to have a web browser to access the system. All the functionalities wiil be processed at the backend. The components have been designed to ensure that minimal disk and memory requirements are needed on the PC client portion.
+
+# 14. Quality
+
+The software architecture supports the quality requirements
+1. The user interface of the ESS shall be designed for ease-of-use and shall be appropriate for a computer-literate user community with no additional training on the System.
+2. Each feature of the ESS shall have built-in online help for the user. Online Help shall include step by step instructions on using the System. Online Help shall include definitions for terms and acronyms.
+3. The ESS shall be available 24 hours a day, 7 days a week. 
+More of the quality parameters for the ESS (Exam Scheduling System) are covered in the Architectural goals and constraints section.
+
+
+
+
+
 
 
 
