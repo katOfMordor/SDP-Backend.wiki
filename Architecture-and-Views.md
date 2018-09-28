@@ -45,8 +45,10 @@ The project incorporates many development tools.
 * Database connection: MySQL connector
 * Schedule: taiga.io
 
+# 7. Architecturally Significant Use Cases
+
 Use Case Diagram:
-![](/home/katofgondor/Desktop/UseCaseDiagram.png)
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/UC.png)
 
 The actor, in this case will be the administrator at the Exams and Graduations Office. The actor will invoke the following use cases: 
 
