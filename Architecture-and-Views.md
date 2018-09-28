@@ -72,17 +72,28 @@ This is a description of the logical view of the architecture. It describes the 
 
 The ESS is divided into 3 layers. The layering model of the ESS application is based on associating each layer with a particular responsibility. This model was chosen because it separates various system responsibilities from one another so as to improve system development, reusability and maintenance. 
 
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/MVC.png)
+
 ## 8.2 Architecturally Significant Design Packages
+
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/class%20diagram.png)
 
 # 9. Process View
 
 A description of the process view of the architecture. It elaborates the run time behaviour of the system. The Sequence Diagram illustrates the exam scheduling organized as executable processes. Processes exist to support uploading csv files, specifying clash parameters, generating the timetable, viewing the timetable in different formats. 
 
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/sequence.png)
+
 # 10. Deployment View
 
 Being a web application, this ESS system is hosted in a remote server. The database is hosted in some other hosting space. Most of the processing (generating the timetable) is done in the backend, so that the client computer does not spend too much of CPU power. A deployment diagram is shown below to visualise the software-to-hardware implementation.
 
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/deployment.png)
+
+
 # 11. Implementation View
+
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/MVC.png)
 
 ESS (Exam Scheduling System) is a web application that follows the MVC architecture pattern. The reason being that, it separates functions into layers thus improving maintainability and reusability.
 
@@ -90,11 +101,26 @@ The client layer contains the graphical user interfaces (web pages). The actions
 
 The model classes can be subdivided into two layers, the business layer and the data layer. Data layer is manipulated through the DBMS framework. The business layer contains the main entity classes that process the actual algorithm.
 
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/package.png)
+
 # 12. Data View
+
+The following is an ER diagram which represents how the database looks and all the attributes and tables. The database implementation for this ER diagram is done using MySQL. The main tables are:
+The following is an ER diagram which represents how the database looks and all the attributes and tables. The database implementation for this ER diagram is done using MySQL. The main tables are:
+
+1. Administrator - The EGO staff member
+2. Parameter
+3. Session
+4. ExampPaper
+5. Course
+
+From that, a class is made for each table in the database, and that makes it possible to access the database.
+
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/erd.png)
 
 # 13. Size and Performance
 
-The selected architecture supports the sizing and timing requirements through the implementation of a client-server architecture. The client portion is implemented on local campus PCs or remote dial up PCs. The size of the software is still not calculated but will be known by the end of the project. The client computers need to have a web browser to access the system. All the functionalities wiil be processed at the backend. The components have been designed to ensure that minimal disk and memory requirements are needed on the PC client portion.
+The selected architecture supports the sizing and timing requirements through the implementation of a client-server architecture. The client portion is implemented on local campus PCs or remote dial up PCs. The size of the software is still not calculated but will be known by the end of the project. The client computers need to have a web browser to access the system. All the functionalities will be processed at the backend. The components have been designed to ensure that minimal disk and memory requirements are needed on the PC client portion.
 
 # 14. Quality
 
