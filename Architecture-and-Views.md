@@ -2,7 +2,7 @@ Architectural Representation
 
 This document presents the architecture as a series of views; use case view, logical view, process view, deployment view and implementation view.  These are views on an underlying Unified Modeling Language (UML) model. This document also describes the data view, performance and quality views of the system.
 
-## ## 2.1 Logical View 
+## 2.1 Logical View 
 Audience: Designers, Programmers, Testing staff
 Area: Functional requirements, system layers
 	Describes the design of object model
@@ -62,11 +62,12 @@ Read course session- invokes Read timetable to find the course in the generated 
 Read course interactions- invokes Read timetable to find all the courses that interact with the specified course in the generated timetable then it displays all the related courses
 Read worst timetable- invokes Read timetable to find the student with the worst timetable and display the worst timetable
 
-8. Logical (Class) View 
+# 8. Logical (Class) View 
 
 This is a description of the logical view of the architecture. It describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. It also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. A class diagram is included to illustrate the relationships between architecturally significant classes, subsystems, packages and layers.
 
-8.1 Layering
+## 8.1 Layering
+
 The ESS is divided into 3 layers. The layering model of the ESS application is based on associating each layer with a particular responsibility. This model was chosen because it separates various system responsibilities from one another so as to improve system development, reusability and maintenance. 
 
 
