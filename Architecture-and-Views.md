@@ -93,7 +93,7 @@ Being a web application, this ESS system is hosted in a remote server. The datab
 
 # 11. Implementation View
 
-![](https://github.com/katOfMordor/SDP-Backend/blob/master/3tier.png)
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/3t22.png)
 
 ESS (Exam Scheduling System) is a web application that follows the MVC architecture pattern. The reason being that, it separates functions into layers thus improving maintainability and reusability.
 
