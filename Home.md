@@ -25,6 +25,30 @@ At a high level the backend will,in end,be able to perform the following tasks:
 ### Technology
 The algorithms in this sections are programmed in python with jupyter-notebook and express.js for the middleware
 
+**Version 1.0**
+
+This is a working version of the Exam time-table. It has the following features:
+* Generate a timetable and input max sessions and clash parameter
+* get the timetable for a particular student in table view
+* Search for a course In the timetable
+* Get the neighbours of a course in table view
+* Show courses in timetable and not papers
+* Select different sorting schemes
+
+**Version 2.0**
+
+This is a working version of the Exam time-table. It has the following features:
+* It shows the papers in a timetable and not the courses
+* It shows timetable in calendar view
+* Merge and split courses
+* Choose Start date of timetable
+* Shows timetables with session numbers
+* Search for multiple Courses
+* Add and deregister a student 
+
+ 
+
+
 
 
 
