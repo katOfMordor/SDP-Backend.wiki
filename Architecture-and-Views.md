@@ -72,7 +72,7 @@ This is a description of the logical view of the architecture. It describes the 
 
 The ESS is divided into 3 layers. The layering model of the ESS application is based on associating each layer with a particular responsibility. This model was chosen because it separates various system responsibilities from one another so as to improve system development, reusability and maintenance. 
 
-![](https://github.com/katOfMordor/SDP-Backend/blob/master/threeTier.png)
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/Ttier.png)
 
 ## 8.2 Architecturally Significant Design Packages
 
@@ -93,7 +93,7 @@ Being a web application, this ESS system is hosted in a remote server. The datab
 
 # 11. Implementation View
 
-![](https://github.com/katOfMordor/SDP-Backend/blob/master/threeTier.png)
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/Ttier.png)
 ESS (Exam Scheduling System) is a web application that follows the MVC architecture pattern. The reason being that, it separates functions into layers thus improving maintainability and reusability.
 
 The client layer contains the graphical user interfaces (web pages). The actions of these web pages are handled by controller classes. Controller classes invokes and instantiates objects of model classes that contain business logic. Separating packages in this manner reduces complexity. This is depicted diagrammatically in the Package Diagram below.
