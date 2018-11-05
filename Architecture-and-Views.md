@@ -2,20 +2,20 @@ Architectural Representation
 
 This document presents the architecture as a series of views; use case view, logical view, process view, deployment view and implementation view.  These are views on an underlying Unified Modeling Language (UML) model. This document also describes the data view, performance and quality views of the system.
 
-## 2.1 Logical View 
+## 1.1 Logical View 
 Audience: Designers, Programmers, Testing staff
 Area: Functional requirements, system layers
 	Describes the design of object model
 
-## 2.2 Process View 
+## 1.2 Process View 
 Audience: Programmers
 Area: Non-functional requirements, describes the design’s concurrency and synchronization aspects.
 
-## 2.3 Deployment View
+## 1.3 Deployment View
 Audience: DB administrators, system engineers, deployment managers
 Area: Persistence- describes architecturally significant persistent elements in the data model. Describes the mapping of the software onto the hardware and shows the system’s distributed aspects. 
 
-## 2.4 Implementation View
+## 1.4 Implementation View
 Audience: Programmers, code testers
 Area: software components, describes the modules and subsystem divisions of the system.
 
