@@ -86,7 +86,7 @@ A description of the process view of the architecture. It elaborates the run tim
 
 # 10. Deployment View
 
-Being a web application, this ESS system is hosted in a remote server. The database is hosted in some other hosting space. Most of the processing (generating the timetable) is done in the backend, so that the client computer does not spend too much of CPU power. A deployment diagram is shown below to visualise the software-to-hardware implementation.
+Being a web application, this ESS system is hosted in a remote server. The database is hosted in some other hosting space. Most of the processing (generating the timetable) is done in the backend, so that the client computer does not spend too much of CPU power. A deployment diagram is shown below to visualise the software to hardware implementation of the system.
 
 ![](https://github.com/katOfMordor/SDP-Backend/blob/master/deployment.png)
 
