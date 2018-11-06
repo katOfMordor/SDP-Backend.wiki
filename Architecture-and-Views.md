@@ -96,7 +96,7 @@ The deployment diagram illustrates the flow of data from the moment enters data 
 
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
-![](https://github.com/katOfMordor/SDP-Backend/blob/master/ccomponent.png)
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/component.png)
 
 ESS (Exam Scheduling System) is a web application that follows the 3 tier architecture pattern. The reason being that, it separates functions into layers thus improving maintainability and reusability.
 
