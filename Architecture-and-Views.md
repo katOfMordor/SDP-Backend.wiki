@@ -96,15 +96,17 @@ The deployment diagram illustrates the flow of data from the moment enters data 
 
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/ccomponent.png)
 
-![](https://github.com/katOfMordor/SDP-Backend/blob/master/Ttier.png)
 ESS (Exam Scheduling System) is a web application that follows the 3 tier architecture pattern. The reason being that, it separates functions into layers thus improving maintainability and reusability.
 
 The client layer contains the graphical user interfaces (web pages). The actions of these web pages are handled by controller classes. Controller classes invokes and instantiates objects of model classes that contain business logic. Separating packages in this manner reduces complexity. This is depicted diagrammatically in the Package Diagram below.
 
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/package.png)
+
 The model classes can be subdivided into two layers, the business layer and the data layer. Data layer is manipulated through the DBMS framework. The business layer contains the main entity classes that process the actual algorithm.
 
-![](https://github.com/katOfMordor/SDP-Backend/blob/master/package.png)
+
 
 # 12. Data View
 
