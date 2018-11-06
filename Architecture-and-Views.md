@@ -72,7 +72,8 @@ This is a description of the logical view of the architecture. It describes the 
 
 The ESS is divided into 3 layers. The layering model of the ESS application is based on associating each layer with a particular responsibility. This model was chosen because it separates various system responsibilities from one another so as to improve system development, reusability and maintenance. 
 
-![](https://github.com/katOfMordor/SDP-Backend/blob/master/3tier.png)
+3-Tier Architecture Pattern
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/3-tier.png)
 
 ## 4.2 Architecturally Significant Design Packages
 
