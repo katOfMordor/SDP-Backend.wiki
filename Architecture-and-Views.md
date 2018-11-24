@@ -100,7 +100,7 @@ Being a web application, this ESS system is hosted in a remote server. The datab
 The deployment diagram illustrates the flow of data from the moment enters data until the functionality is performed by the system.
 
 Deployment Diagram:
-![](https://github.com/katOfMordor/SDP-Backend/blob/master/deployment diagram.png)
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/deployment-diagram.png)
 
 ESS (Exam Scheduling System) is a web application that follows the 3 tier architecture pattern. The reason being that, it separates functions into layers thus improving maintainability and reusability.
 
