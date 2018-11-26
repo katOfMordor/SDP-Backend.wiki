@@ -33,6 +33,8 @@ REQ-16: The system must generate a timetable within 5 minutes
 REQ-17: The system must provide continuous maintenance 
 
 
+
+
 UC1: Upload csv file
 
 UC2: Select courses
@@ -59,3 +61,8 @@ UC12: Merge courses
 
 UC13: Update timetable
 
+
+
+
+## Traceability matrix
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/matrix.png)
