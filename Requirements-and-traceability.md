@@ -65,4 +65,4 @@ UC13: Update timetable
 
 
 ## Traceability matrix
-![](https://github.com/katOfMordor/SDP-Backend/blob/master/matrix.png)
+![](https://github.com/katOfMordor/SDP-Backend/blob/master/traceability.png)
