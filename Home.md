@@ -47,9 +47,16 @@ This is a working version of the Exam time-table. It has the following features:
 * Add and deregister a student 
 
 **Version 3.0**
+In addition to version 3, the new features are:
+* Shows the list of students with the worst timetable
+* Shows summary data 
+* Shows relative and absolute neighbour interactions
+* Manually editing the timetable
+
+**Version 4.0**
 
 In addition to the above.It has the following features:
-* Show summary Data
+* Show summary Data with final clash parameter
 * Worst timetable students are clickable and show timetable
 * Merge and split courses
 * Account for weekends for cost function
