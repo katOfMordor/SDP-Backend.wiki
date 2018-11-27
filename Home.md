@@ -46,6 +46,15 @@ This is a working version of the Exam time-table. It has the following features:
 * Search for multiple Courses
 * Add and deregister a student 
 
+**Version 3.0**
+
+In addition to the above.It has the following features:
+* Show summary Data
+* Worst timetable students are clickable and show timetable
+* Merge and split courses
+* Account for weekends for cost function
+* Shows timetables with session numbers
+
  
 
 
